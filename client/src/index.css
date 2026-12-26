@@ -1,22 +1,92 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
-  font-family: Arial, sans-serif;
-  max-width: 600px;
-  margin: 30px auto;
-  padding: 0 15px;
+  margin: 0;
+  padding: 30px 15px;
+  background: #7c5912;
+  color: #c2c9d3;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+main {
+  max-width: 640px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  color: #000000;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  background: rgb(123, 60, 60);
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #0001;
+}
+
+input {
+  flex: 1;
+  min-width: 140px;
 }
 
 input,
 select,
 button {
-  padding: 8px;
-  margin: 4px;
+  padding: 9px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+form button {
+  background: #307255;
+  color: white;
+  border: none;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
 }
 
 li {
-  border-bottom: 1px solid #ccc;
-  padding: 8px 0;
+  background: white;
+  margin-top: 12px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border-left: 5px solid #2563eb;
+  box-shadow: 0 2px 8px #0001;
+}
+
+li select,
+li button {
+  margin: 10px 8px 0 0;
+}
+
+li button {
+  background: #e0ecff;
+  color: #1d4ed8;
+  border: none;
+}
+
+li button:last-child {
+  background: #fee2e2;
+  color: #b91c1c;
 }
 
 .error {
-  color: red;
+  color: #b91c1c;
+  background: #fee2e2;
+  padding: 10px;
+  border-radius: 8px;
 }
